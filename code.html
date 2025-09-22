@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Lyrics Digital Marketing</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            primary: "#FFFFFF",
+            "background-light": "#F3F4F6",
+            "background-dark": "#111827",
+          },
+          fontFamily: {
+            display: ["Poppins", "sans-serif"],
+          },
+          borderRadius: {
+            DEFAULT: "1rem",
+          },
+        },
+      },
+    };
+  </script>
+<style>
+    .script-font {
+      font-family: 'Brush Script MT', 'Brush Script Std', cursive;
+    }
+    .bg-grid-pattern {
+      background-image: linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+      background-size: 2rem 2rem;
+    }
+    .dark .bg-grid-pattern-dark {
+      background-image: linear-gradient(to right, rgba(255, 255, 255, 0.08) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+      background-size: 3rem 3rem;
+    }
+    .glow-effect {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 400px;
+      height: 400px;
+      background: radial-gradient(circle, rgba(99, 102, 241, 0.3) 0%, rgba(99, 102, 241, 0) 60%);
+      transform: translate(-50%, -50%);
+      pointer-events: none;
+      z-index: 0;
+    }
+    .bg-tech {
+      background-color: #0a0a2a;
+      background-image:
+        radial-gradient(circle at 10% 20%, rgba(100, 116, 225, 0.1) 0%, transparent 40%),
+        radial-gradient(circle at 90% 80%, rgba(219, 39, 119, 0.1) 0%, transparent 40%);
+    }
+    .bg-tech-dark {
+      background-color: #02041a;
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+        linear-gradient(to right, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+      background-size: 20px 20px;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-tech-dark font-display text-gray-300">
+<div class="min-h-screen flex flex-col relative overflow-hidden">
+<div class="glow-effect"></div>
+<header class="sticky top-0 bg-tech-dark/80 backdrop-blur-sm shadow-md z-20 shadow-indigo-500/10">
+<div class="container mx-auto px-6 py-4 flex justify-between items-center">
+<div class="flex items-center space-x-2">
+<img alt="Lyrics Digital Marketing logo" class="h-10 w-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLRWGqj9UU3woQ2MabWK95W6f1vqE5w1dwxhgbhiTCkS0Rjb0hcWiA6O64Rfv3RQNbQhEcCDPIKsmNGQTxP1zsZrxHwsFaqrFfV2A12o8v4I9ddepoAIef7w-Xs0RPYenLG94z41EYMMlxfYRb3wbrgDIlfFjQXwOI4p7WpsxZt6RWuUxL7oXAliH7Ce-hY9eIKNcaFM2A9fyYym6xJlBYAf1jlbHIBLVdYC1AeOs6OqCaFO7loa4iilL35DKqAyai_Y8VvW9uZ7s"/>
+<span class="text-xl font-bold text-gray-200">Lyrics</span>
+</div>
+<button class="text-gray-200 md:hidden" id="menu-btn">
+<span class="material-icons">menu</span>
+</button>
+<nav class="hidden md:flex space-x-8 items-center">
+<a class="text-gray-300 hover:text-indigo-400 transition-colors" href="#services">Services</a>
+<a class="text-gray-300 hover:text-indigo-400 transition-colors" href="#about">About</a>
+<a class="text-gray-300 hover:text-indigo-400 transition-colors" href="#contact">Contact</a>
+<button class="text-gray-300" id="theme-toggle">
+<span class="material-icons">brightness_6</span>
+</button>
+</nav>
+</div>
+<div class="hidden md:hidden px-6 pt-2 pb-4 space-y-2" id="mobile-menu">
+<a class="block text-gray-300" href="#services">Services</a>
+<a class="block text-gray-300" href="#about">About</a>
+<a class="block text-gray-300" href="#contact">Contact</a>
+<button class="w-full text-left text-gray-300 flex items-center space-x-2" id="theme-toggle-mobile">
+<span class="material-icons">brightness_6</span>
+<span>Toggle Theme</span>
+</button>
+</div>
+</header>
+<main class="flex-grow z-10">
+<section class="bg-tech-dark text-center py-20 px-6 relative">
+<div class="container mx-auto relative">
+<h1 class="text-4xl md:text-6xl font-bold text-white mb-4">Amplify Your Digital Presence</h1>
+<p class="text-lg md:text-xl text-gray-300 mb-8 max-w-2xl mx-auto">We specialize in Digital Marketing, Social Media Handling, Brand Promotions, and Influencer Marketing to make your brand sing.</p>
+<a class="bg-indigo-600 text-white font-bold py-3 px-8 rounded-full hover:bg-indigo-700 transition duration-300 transform hover:scale-105" href="#contact">Get Started</a>
+</div>
+</section>
+<section class="py-20 px-6 bg-tech" id="services">
+<div class="container mx-auto">
+<h2 class="text-3xl font-bold text-center text-white mb-12">Our Services</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<div class="bg-slate-800/50 p-8 rounded-lg shadow-lg text-center border border-indigo-500/30 hover:border-indigo-500/80 transition-all duration-300 transform hover:-translate-y-2">
+<span class="material-icons text-4xl text-indigo-400 mb-4">campaign</span>
+<h3 class="text-xl font-bold text-white mb-2">Digital Marketing</h3>
+<p class="text-gray-400">Comprehensive strategies to boost your online visibility and engagement.</p>
+</div>
+<div class="bg-slate-800/50 p-8 rounded-lg shadow-lg text-center border border-indigo-500/30 hover:border-indigo-500/80 transition-all duration-300 transform hover:-translate-y-2">
+<span class="material-icons text-4xl text-indigo-400 mb-4">person_pin</span>
+<h3 class="text-xl font-bold text-white mb-2">Social Media Handling</h3>
+<p class="text-gray-400">We handle the content, growth, and engagement for top influencers.</p>
+</div>
+<div class="bg-slate-800/50 p-8 rounded-lg shadow-lg text-center border border-indigo-500/30 hover:border-indigo-500/80 transition-all duration-300 transform hover:-translate-y-2">
+<span class="material-icons text-4xl text-indigo-400 mb-4">volume_up</span>
+<h3 class="text-xl font-bold text-white mb-2">Brand Promotion</h3>
+<p class="text-gray-400">Creative campaigns that make your brand's voice heard loud and clear.</p>
+</div>
+<div class="bg-slate-800/50 p-8 rounded-lg shadow-lg text-center border border-indigo-500/30 hover:border-indigo-500/80 transition-all duration-300 transform hover:-translate-y-2">
+<span class="material-icons text-4xl text-indigo-400 mb-4">group</span>
+<h3 class="text-xl font-bold text-white mb-2">Influencer Marketing</h3>
+<p class="text-gray-400">Connecting your brand with the right influencers to reach your target audience.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 px-6 bg-tech-dark relative" id="about">
+<div class="container mx-auto flex flex-col md:flex-row items-center gap-12 relative">
+<div class="md:w-1/2">
+<img alt="Team discussing marketing strategy" class="rounded-lg shadow-lg w-full shadow-indigo-500/20" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKyyBWbtnQBLW_pbiHCPn0-p900Kn7Iunt0WX6-6SMUDdjsffnVZ6NIqvJHsZeAJADWxErJ5yVHuNFZTaOCWNNh2E6-9xga9PZI8y-dZIyDmvcmykGvTPw8_fzjKrrV_ZwDleJF4OYAMN_C7iPqmcJSTmCdu2RAkempSXVSlmHYEQYo9Pz_M3V0jFYYJn-_hpAclZmEYLyM3cu03MB7d_FZuHk6cJYpBCm1QqkGi7sx22Ndc1GI_D8EiOAWg6ojbb1vhwhibQF_DI"/>
+</div>
+<div class="md:w-1/2">
+<h2 class="text-3xl font-bold text-white mb-4">Who We Are</h2>
+<p class="text-gray-400 mb-4">
+              Lyrics Digital Marketing was born from a passion for creating harmonious connections between brands and their audiences. We believe that every brand has a unique story, a 'lyric', waiting to be sung. Our mission is to compose and conduct digital marketing symphonies that resonate with people and drive results.
+            </p>
+<p class="text-gray-400">
+              Our team is a blend of creative minds, strategic thinkers, and digital experts dedicated to orchestrating your success.
+            </p>
+</div>
+</div>
+</section>
+<section class="py-20 px-6 bg-tech" id="testimonials">
+<div class="container mx-auto">
+<h2 class="text-3xl font-bold text-center text-white mb-12">What Our Clients Say</h2>
+<div class="relative">
+<div class="overflow-hidden">
+<div class="flex transition-transform duration-500 ease-in-out" id="testimonial-carousel">
+<div class="min-w-full flex-shrink-0">
+<div class="bg-slate-800/50 p-8 rounded-lg shadow-lg max-w-2xl mx-auto text-center border border-indigo-500/30">
+<p class="text-gray-400 mb-6 italic">"Lyrics Digital helped us find our voice and reach an audience we never thought possible. Their creativity and dedication are unmatched."</p>
+<div class="flex items-center justify-center">
+<img alt="Client 1 avatar" class="w-12 h-12 rounded-full mr-4" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB23Y1S3bK77n26bVj2yq3tXmQyZ9L4p0wB3eT9fWqK6n1c2d3r4s5t6u7v8w9x0y1z"/>
+<div>
+<h4 class="font-bold text-white">Jessica Miller</h4>
+<p class="text-gray-500 text-sm">CEO, Sunrise Apparel</p>
+</div>
+</div>
+</div>
+</div>
+<div class="min-w-full flex-shrink-0">
+<div class="bg-slate-800/50 p-8 rounded-lg shadow-lg max-w-2xl mx-auto text-center border border-indigo-500/30">
+<p class="text-gray-400 mb-6 italic">"The influencer marketing campaign they ran for us was a huge success. We saw a massive increase in engagement and sales."</p>
+<div class="flex items-center justify-center">
+<img alt="Client 2 avatar" class="w-12 h-12 rounded-full mr-4" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD34E5S6bK78n27bVj3yq4tXmQyZ0L5p0wB4eT9fWqK7n1c2d3r4s5t6u7v8w9x0y1z"/>
+<div>
+<h4 class="font-bold text-white">David Chen</h4>
+<p class="text-gray-500 text-sm">Marketing Director, TechGadget</p>
+</div>
+</div>
+</div>
+</div>
+<div class="min-w-full flex-shrink-0">
+<div class="bg-slate-800/50 p-8 rounded-lg shadow-lg max-w-2xl mx-auto text-center border border-indigo-500/30">
+<p class="text-gray-400 mb-6 italic">"Managing our influencer pages was a full-time job. Lyrics Digital took it over and our growth has been exponential. Highly recommended!"</p>
+<div class="flex items-center justify-center">
+<img alt="Client 3 avatar" class="w-12 h-12 rounded-full mr-4" src="https://lh3.googleusercontent.com/aida-public/AB6AXuE45F6S7bK89n28bVj4yq5tXmQyZ1L6p0wB5eT9fWqK8n1c2d3r4s5t6u7v8w9x0y1z"/>
+<div>
+<h4 class="font-bold text-white">Sarah Lee</h4>
+<p class="text-gray-500 text-sm">Founder, FitLife Influencer</p>
+</div>
+</div>
+</div>
+</div>
+<div class="min-w-full flex-shrink-0">
+<div class="bg-slate-800/50 p-8 rounded-lg shadow-lg max-w-2xl mx-auto text-center border border-indigo-500/30">
+<p class="text-gray-400 mb-6 italic">"Their team is professional and result-oriented. We've seen a significant boost in our online presence since partnering with them."</p>
+<div class="flex items-center justify-center flex-col">
+<img alt="Client 4 avatar" class="w-12 h-12 rounded-full mb-4" src="https://lh3.googleusercontent.com/a/ACg8ocK_1Y-L2gMRyO-2Yg1q-ZgS3t7pP-qA4oB_3X8Y9eFk=s96-c"/>
+<div>
+<h4 class="font-bold text-white">Muthukumaran, CEO of All in Thamizh</h4>
+<p class="text-gray-500 text-sm">making the statement on our channel Lyrics and praising our service</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="flex justify-center mt-4 space-x-2">
+<button class="w-3 h-3 rounded-full bg-gray-700 focus:outline-none" data-slide-to="0"></button>
+<button class="w-3 h-3 rounded-full bg-gray-700 focus:outline-none" data-slide-to="1"></button>
+<button class="w-3 h-3 rounded-full bg-gray-700 focus:outline-none" data-slide-to="2"></button>
+<button class="w-3 h-3 rounded-full bg-gray-700 focus:outline-none" data-slide-to="3"></button>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 px-6 bg-tech-dark relative" id="contact">
+<div class="container mx-auto max-w-xl text-center relative">
+<h2 class="text-3xl font-bold text-white mb-4">Let's Make Some Noise</h2>
+<p class="text-gray-400 mb-8">Ready to top the charts? Get in touch with us to discuss your project.</p>
+<form action="#" method="POST">
+<div class="space-y-6">
+<div>
+<input class="w-full p-4 rounded-lg bg-slate-800/50 border border-indigo-500/30 text-white placeholder-gray-500 focus:ring-2 focus:ring-indigo-400 focus:border-indigo-400" name="name" placeholder="Your Name" type="text"/>
+</div>
+<div>
+<input class="w-full p-4 rounded-lg bg-slate-800/50 border border-indigo-500/30 text-white placeholder-gray-500 focus:ring-2 focus:ring-indigo-400 focus:border-indigo-400" name="email" placeholder="Your Email" type="email"/>
+</div>
+<div>
+<textarea class="w-full p-4 rounded-lg bg-slate-800/50 border border-indigo-500/30 text-white placeholder-gray-500 focus:ring-2 focus:ring-indigo-400 focus:border-indigo-400" name="message" placeholder="Your Message" rows="4"></textarea>
+</div>
+<div>
+<button class="w-full bg-indigo-600 text-white font-bold py-4 px-8 rounded-full hover:bg-indigo-700 transition duration-300 transform hover:scale-105" type="submit">Send Message</button>
+</div>
+</div>
+</form>
+</div>
+</section>
+</main>
+<footer class="bg-black py-8 z-10">
+<div class="container mx-auto px-6 text-center text-gray-500">
+<p>© 2024 Lyrics Digital Marketing. All Rights Reserved.</p>
+</div>
+</footer>
+</div>
+<script>
+    // Dark mode toggle
+    const themeToggle = document.getElementById('theme-toggle');
+    const themeToggleMobile = document.getElementById('theme-toggle-mobile');
+    const toggle = () => {
+      document.documentElement.classList.toggle('dark');
+    }
+    themeToggle.addEventListener('click', toggle);
+    themeToggleMobile.addEventListener('click', toggle);
+    // Mobile menu toggle
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    // Testimonial Carousel
+    const carousel = document.getElementById('testimonial-carousel');
+    const dots = document.querySelectorAll('[data-slide-to]');
+    let currentSlide = 0;
+    function showSlide(n) {
+      currentSlide = (n + dots.length) % dots.length;
+      carousel.style.transform = `translateX(-${currentSlide * 100}%)`;
+      dots.forEach((dot, i) => {
+        dot.classList.toggle('bg-indigo-400', i === currentSlide);
+        dot.classList.toggle('bg-gray-700', i !== currentSlide);
+      });
+    }
+    dots.forEach((dot, i) => {
+      dot.addEventListener('click', () => {
+        showSlide(i);
+      });
+    });
+    let autoSlide = setInterval(() => {
+      showSlide(currentSlide + 1);
+    }, 5000);
+    showSlide(0);
+  </script>
+
+</body></html>
